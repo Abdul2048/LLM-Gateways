@@ -1004,19 +1004,5 @@ For most teams, **LiteLLM is the right starting point** — open source, full co
 4. **LangChain + LiteLLM** = unified backend for any agentic app you build
 5. In production, run LiteLLM as a **standalone proxy** with `config.yaml`
 
-**📺 If this helped you, please:**
-- 👍 Like the video
-- 🔔 Subscribe to **@krishnaik06**
-- 💬 Drop a comment with your gateway use case
-- 🔗 Share with someone building GenAI apps
-
-**🔗 Resources:**
-- LiteLLM docs: https://docs.litellm.ai
-- LangChain docs: https://python.langchain.com
-- Live classes: https://krishnaik.in/liveclasses
-- All projects: https://krishnaik.in/projects
-- YouTube: https://youtube.com/@krishnaik06
-
 ---
 
-*Happy building! See you in the next video 🚀*
